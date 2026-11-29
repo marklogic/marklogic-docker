@@ -175,6 +175,8 @@ endif
 scap-scan:
 	# Clean up any existing scap-scan container from previous runs
 	docker rm -f scap-scan 2>/dev/null || true
+	# Start from an empty directory so restored files from a previous build (owned by the agent user) are not reused
+	rm -rf scap
 	mkdir -p scap
 	([ -f scap-security-guide-${open_scap_version}.zip ] && unzip -t scap-security-guide-${open_scap_version}.zip > /dev/null 2>&1) || (rm -f scap-security-guide-${open_scap_version}.zip && curl -Lso scap-security-guide-${open_scap_version}.zip https://github.com/ComplianceAsCode/content/releases/download/v${open_scap_version}/scap-security-guide-${open_scap_version}.zip)
 #UBI9 needs a different version of the evaluation profile

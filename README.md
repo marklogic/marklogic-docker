@@ -53,10 +53,7 @@ Published image artifact details: https://github.com/marklogic/marklogic-docker,
 
 ## Docker image hardening
 
-Docker images with `rootless` variants are hardened using Openscap (<https://github.com/OpenSCAP/openscap>).
-
-Scoring : 96.67%
-See [Known Issues and Limitations](#known-issues-and-limitations)
+Docker images with `rootless` variants are hardened using Openscap (<https://github.com/OpenSCAP/openscap>). We have taken steps to achieve a 100% CIS profile score for these images, and we are committed to maintaining it.
 
 ## FIPS Enabled
 

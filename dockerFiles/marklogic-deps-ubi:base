@@ -49,4 +49,4 @@ RUN update-crypto-policies --set FIPS
 FROM platform AS deps
 
 # Must match the UBI8 glibc build installed by the platform stage.
-RUN rpm -i https://download.rockylinux.org/pub/rocky/8/BaseOS/x86_64/os/Packages/l/libnsl-2.28-251.el8_10.53.x86_64.rpm
+RUN rpm -i https://download.rockylinux.org/pub/rocky/8/BaseOS/x86_64/os/Packages/l/libnsl-2.28-251.el8_10.55.x86_64.rpm

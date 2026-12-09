@@ -4,7 +4,7 @@
 #
 ###############################################################
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1795198179 AS platform
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796160797 AS platform
 LABEL "com.marklogic.maintainer"="docker@marklogic.com"
 
 # Extra UBI-repo packages for the platform image, space separated

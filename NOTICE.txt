@@ -1,18 +1,18 @@
 
- Progress MarkLogic Server Docker 2.3.1                                                                Updated October 2026
+ Progress MarkLogic Server Docker 2.4.0                                                                Updated December 2026
 
  ----------------------------------------------------------------------------------------------------------------------------
  NOTICES REPORT
  ----------------------------------------------------------------------------------------------------------------------------
 
  Portions of the Products include certain open source and commercial third-party components listed below ("Third-Party
- Components"). The authors of the Third-Party Components require Progress Software Corporation ("PSC") to include the
- following notices and additional licensing terms as a condition of PSC's use of such Third-Party Components. You
- acknowledge that the authors of the Third-Party Components have no obligation to provide support to you for the Third-Party
- Components or the Product. You hereby undertake to comply with all licenses related to the applicable Third-Party
+ Components"). The authors of the Third-Party Components require Progress Software Corporation ("PSC") to include
+ the following notices and additional licensing terms as a condition of PSC's use of such Third-Party Components. You
+ acknowledge that the authors of the Third-Party Components have no obligation to provide support to you for the Third-
+ Party Components or the Product. You hereby undertake to comply with all licenses related to the applicable Third-Party
  Components. Notwithstanding anything to the contrary, to the extent that any of the terms and conditions of the Progress
- Agreement conflict, vary, or are in addition to the terms and conditions of the aforementioned third-party licenses for these
- technologies, such terms and conditions are offered by PSC alone and not by any other party.
+ Agreement conflict, vary, or are in addition to the terms and conditions of the aforementioned third-party licenses for
+ these technologies, such terms and conditions are offered by PSC alone and not by any other party.
 
  ----------------------------------------------------------------------------------------------------------------------------
  Report Content
@@ -37,31 +37,32 @@
 
  ----------------------------------------------------------------------------------------------------------------------------
 
- NOTICE FROM PROGRESS SOFTWARE CORPORATION: Additional notices may be included in the release notes or other
- documentation that accompanies updates received in connection with support of the Product.
+ NOTICE FROM PROGRESS SOFTWARE CORPORATION: Additional notices may be included in the release notes or
+ other documentation that accompanies updates received in connection with support of the Product.
 
  ----------------------------------------------------------------------------------------------------------------------------
 
  PUBLISH SOURCE REQUIREMENTS
- The Product contains the following third-party technologies licensed to PSC for which User is subject to the terms of a third-
- party license, a copy of which is included herein. PSC will, at Licensee's request, provide a copy of the source code for
- these third-party technologies, including modifications, if any, made by PSC. PSC may charge reasonable shipping and
- handling charges for such distribution. Licensee may also obtain the source code for these third-party technologies through
- http://iue.progress.com/3dpartysoftwares/Pages/default.aspx by following the instructions set forth therein.
+ The Product contains the following third-party technologies licensed to PSC for which User is subject to the terms of a
+ third-party license, a copy of which is included herein. PSC will, at Licensee's request, provide a copy of the source
+ code for these third-party technologies, including modifications, if any, made by PSC. PSC may charge reasonable
+ shipping and handling charges for such distribution. Licensee may also obtain the source code for these third-party
+ technologies through http://iue.progress.com/3dpartysoftwares/Pages/default.aspx by following the instructions set
+ forth therein.
 
   libnsl | 2.28
   libnsl | 2.34
   Red Hat Universal Base Image 8 (UBI8) | 8.10
-  Red Hat Universal Base Image 9 (UBI9) | 9.8
+  Red Hat Universal Base Image 9 (UBI9) | 9.9
 
  ----------------------------------------------------------------------------------------------------------------------------
 
  LGPL LICENSE REQUIREMENTS
  The Product contains the following third-party technologies, which are subject to the terms of the GNU Library General
- Public License Version 2 (LGPL v2), GNU Lesser General Public License Version 2.1 (LGPL v2.1) or GNU Lesser General
- Public License Version 3 (LGPL v3).  In compliance with such Licenses, PSC provides You with reverse-engineering
- permission solely to the extent necessary in order to debug modifications made to libraries licensed under the LGPL v2,
- LGPL v2.1, or LGPL v3 (as identified herein).
+ Public License Version 2 (LGPL v2), GNU Lesser General Public License Version 2.1 (LGPL v2.1) or GNU Lesser
+ General Public License Version 3 (LGPL v3).  In compliance with such Licenses, PSC provides You with reverse-
+ engineering permission solely to the extent necessary in order to debug modifications made to libraries licensed under
+ the LGPL v2, LGPL v2.1, or LGPL v3 (as identified herein).
 
   libnsl | 2.28
   libnsl | 2.34
@@ -81,7 +82,7 @@ Components:
 | Red Hat Universal Base Image 8 (UBI8)  |                                       | Red Hat Universal Base Image End User    |
 |   8.10                                 |                                       |   License Agreement                      |
 | Red Hat Universal Base Image 9 (UBI9)  |                                       | Red Hat Universal Base Image End User    |
-|   9.8                                  |                                       |   License Agreement                      |
+|   9.9                                  |                                       |   License Agreement                      |
 | Robot Framework 6.1.1                  | http://robotframework.org/            | Apache License 2.0                       |
 | robotframework-requests 0.9.7          | http://github.com/bulkan/robotframewo | MIT License                              |
 |                                        |   rk-requests                         |                                          |
@@ -802,7 +803,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ---
 
 Red Hat Universal Base Image End User License Agreement
-(Red Hat Universal Base Image 8 (UBI8) 8.10, Red Hat Universal Base Image 9 (UBI9) 9.8)
+(Red Hat Universal Base Image 8 (UBI8) 8.10, Red Hat Universal Base Image 9 (UBI9) 9.9)
 
 END USER LICENSE AGREEMENT
 RED HAT UNIVERSAL BASE IMAGE

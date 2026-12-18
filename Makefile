@@ -95,7 +95,7 @@ endif
 	sed -i -e 's^ML_VERSION_PLACEHOLDER^${marklogicVersion}^g' ./test/structure-test.yaml
 	sed -i -e 's^ML_DOCKER_VERSION_PLACEHOLDER^${dockerVersion}^g' ./test/structure-test.yaml
 	sed -i -e 's^BRANCH_PLACEHOLDER^${build_branch}^g' ./test/structure-test.yaml
-	container-structure-test test --config ./test/structure-test.yaml --image ${current_image} \
+	container-structure-test test --config ./test/structure-test.yaml $(if $(findstring rootless,$(docker_image_type)),--config ./test/structure-test-rootless.yaml) --image ${current_image} \
 		$(if $(Jenkins), --output junit | tee container-structure-test.xml,)
 
 #***************************************************************************
@@ -175,6 +175,8 @@ endif
 scap-scan:
 	# Clean up any existing scap-scan container from previous runs
 	docker rm -f scap-scan 2>/dev/null || true
+	# Start from an empty directory so restored files from a previous build (owned by the agent user) are not reused
+	rm -rf scap
 	mkdir -p scap
 	([ -f scap-security-guide-${open_scap_version}.zip ] && unzip -t scap-security-guide-${open_scap_version}.zip > /dev/null 2>&1) || (rm -f scap-security-guide-${open_scap_version}.zip && curl -Lso scap-security-guide-${open_scap_version}.zip https://github.com/ComplianceAsCode/content/releases/download/v${open_scap_version}/scap-security-guide-${open_scap_version}.zip)
 #UBI9 needs a different version of the evaluation profile
